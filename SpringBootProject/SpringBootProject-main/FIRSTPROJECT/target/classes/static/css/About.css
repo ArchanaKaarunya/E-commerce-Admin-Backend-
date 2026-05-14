@@ -1,0 +1,81 @@
+/* Reset default spacing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('/image/About.jpg'); /* Add background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white; /* Changed all text color to white */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    font-size: 36px;
+    color: white; /* Heading color set to white */
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 22px;
+    color: rgb(64, 0, 64); /* Optional: light red for better contrast */
+    margin-top: 30px;
+}
+
+p {
+    font-size: 18px;
+    color: white; /* Paragraph text set to white */
+    margin-bottom: 10px;
+}
+
+/* Contact links */
+.contact-links {
+    margin-top: 20px;
+}
+
+.contact-links h4 {
+    font-size: 20px;
+    color: white; /* Contact heading set to white */
+    margin-bottom: 10px;
+}
+
+.contact-links a {
+    display: block;
+    font-size: 18px;
+    color: #add8ff; /* Light blue for contrast */
+    text-decoration: none;
+    margin: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.contact-links a:hover {
+    color: #ffffff; /* White on hover */
+}
+/* Submit Button Styling */
+/* Submit Button Styling */
+input[type="submit"] {
+    width: auto; /* Make the button smaller */
+    padding: 10px 20px; /* Adjust padding for a smaller size */
+    background-color: #28a745; /* Green color */
+    color: white; /* White text */
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+    text-align: center;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838; /* Darker green on hover */
+}

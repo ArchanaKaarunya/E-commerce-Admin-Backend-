@@ -1,0 +1,69 @@
+/* Reset default spacing for all elements */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('/image/productDetail.jpg'); /* Add background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 40px 20px;
+    color: #333;
+    text-align: center;
+}
+
+/* Heading styling for Product Details */
+h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Styling for product details container */
+.product-details {
+    background-color: rgba(255, 255, 255, 0.8); /* Light white background with transparency */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Styling for the product details text */
+.product-details p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/* Strong text styling for labels in product details */
+.product-details strong {
+    font-weight: bold;
+}
+
+/* Button styling (Back to Home and Buy Now buttons) */
+input[type="submit"] {
+    width: auto; /* Set width to auto for smaller horizontal size */
+    padding: 14px 30px; /* Increase vertical padding and decrease horizontal padding */
+    background-color: #3498db; /* Blue color */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+    margin-bottom: 10px; /* Add space between buttons */
+}
+
+/* Hover effect for buttons */
+input[type="submit"]:hover {
+    background-color: #2980b9; /* Darker blue on hover */
+}

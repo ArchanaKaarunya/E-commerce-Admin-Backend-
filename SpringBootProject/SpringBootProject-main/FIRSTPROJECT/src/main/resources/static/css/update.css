@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* General body styling with background image */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('/image/Update.jpg'); /* Correct path for the Update background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 40px 20px;
+    color: black; /* Ensure all body text is black */
+    text-align: center;
+}
+
+/* Heading styling */
+h2 {
+    font-size: 32px; /* Increased font size */
+    color: black; /* Make the heading black */
+    margin-bottom: 40px; /* Increased margin for spacing */
+}
+
+/* Form container styling */
+form {
+    background-color: rgba(255, 255, 255, 0.8);     /* Even lighter white background */
+    padding: 40px 40px 30px; /* Adjusted padding */
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1); /* Slightly darker shadow for more depth */
+    width: 100%;
+    max-width: 600px; /* Fixed max width */
+    margin: 0 auto;
+    text-align: left;
+     /* Added border to make the box clearer */
+}
+
+/* Ensure all text inside the form is black */
+form, form * {
+    color: black;
+}
+
+/* Label styling */
+label {
+    font-size: 20px; /* Larger font size for labels */
+    color: black; /* Label text in black */
+    margin-bottom: 12px; /* Increased space between label and input */
+    display: block;
+}
+
+/* Input field styling */
+input[type="number"] {
+    width: 100%;
+    padding: 15px; /* Increased padding for larger input fields */
+    margin-bottom: 20px; /* Reduced margin to bring the boxes closer */
+    border-radius: 8px;
+    border: 1px solid #ccc; /* Clear border color */
+    font-size: 18px; /* Larger text inside input fields */
+    color: black; /* Input text color */
+}
+
+/* Input field focus */
+input[type="number"]:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Submit Button styling */
+button {
+    width: 100%;
+    padding: 15px; /* Increased padding for bigger button */
+    background-color: #000000; /* Black background */
+    color: white; /* Make text inside the button white */
+    border: none;
+    border-radius: 8px;
+    font-size: 18px; /* Larger font size for the button text */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px; /* Increased margin for spacing */
+}
+
+button:hover {
+    background-color: #444444; /* Darker black on hover */
+}
+
+/* Success message styling */
+p {
+    font-size: 18px;
+    color: green;
+    margin-top: 20px;
+}
+
+/* "Back to Home" button styling */
+input[type="submit"] {
+    width: 100%;
+    padding: 15px; /* Increased padding for bigger button */
+    background-color: #000000; /* Black background */
+    color: white; /* Make text inside the button white */
+    border: none;
+    border-radius: 8px;
+    font-size: 18px; /* Larger font size for the button text */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 30px; /* Increased margin for spacing */
+}
+
+input[type="submit"]:hover {
+    background-color: #444444; /* Darker black on hover */
+}
